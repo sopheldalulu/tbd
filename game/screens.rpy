@@ -260,7 +260,11 @@ screen quick_menu():
 
             textbutton _("Q.Save") action QuickSave()
             textbutton _("Q.Load") action QuickLoad()
-            textbutton _("Prefs") action ShowMenu('preferences')
+            #textbutton _("Prefs") action ShowMenu('preferences')
+            imagebutton:
+                auto "images/preferences.png"
+                action ShowMenu('preferences')
+
 
 
 ## This code ensures that the quick_menu screen is displayed in-game, whenever
