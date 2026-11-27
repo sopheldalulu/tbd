@@ -309,16 +309,22 @@ screen navigation():
 
             #textbutton _("Start") action Start()
             imagebutton:
-                idle "gui/start.png"
-                hover Transform("gui/start.png", zoom=1.05)
+                idle "images/start.png"
+                hover Transform("images/start.png", zoom=1.05)
 
         else:
 
             textbutton _("History") action ShowMenu("history")
 
-            textbutton _("Save") action ShowMenu("save")
+            ##textbutton _("Save") action ShowMenu("save")
+            imagebutton:
+                idle "images/save.png"
+                hover Transform("images/save.png", zoom=1.05)
 
-        textbutton _("Load") action ShowMenu("load")
+        ##textbutton _("Load") action ShowMenu("load")
+        imagebutton:
+                idle "images/load.png"
+                hover Transform("images/load.png", zoom=1.05)
 
         textbutton _("Preferences") action ShowMenu("preferences")
 
