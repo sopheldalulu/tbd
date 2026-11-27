@@ -247,23 +247,20 @@ screen quick_menu():
             style "quick_menu"
 
             textbutton _("Back") action Rollback()
-            ##imagebutton:
-                ##auto "images/start_%s.png"
-                ##action Start()
             textbutton _("History") action ShowMenu('history')
             textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("Auto") action Preference("auto-forward", "toggle")
             ##textbutton _("Save") action ShowMenu('save')
             imagebutton:
-                auto "images/save.png"
-                action ShowMenu('save')
+                idle "images/save.png"
+                hover Transform("images/save.png", zoom=1.05)
 
             textbutton _("Q.Save") action QuickSave()
             textbutton _("Q.Load") action QuickLoad()
             #textbutton _("Prefs") action ShowMenu('preferences')
             imagebutton:
-                auto "images/preferences.png"
-                action ShowMenu('preferences')
+                idle "images/preferences.png"
+                hover Transform("images/preferences.png", zoom=1.05)
 
 
 
@@ -312,8 +309,8 @@ screen navigation():
 
             #textbutton _("Start") action Start()
             imagebutton:
-                auto "images/start.png"
-                action Start()
+                idle "gui/start.png"
+                hover Transform("gui/start.png", zoom=1.05)
 
         else:
 
