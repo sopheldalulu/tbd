@@ -310,7 +310,10 @@ screen navigation():
 
         if main_menu:
 
-            textbutton _("Start") action Start()
+            #textbutton _("Start") action Start()
+            imagebutton:
+                auto "images/start.png"
+                action Start()
 
         else:
 
