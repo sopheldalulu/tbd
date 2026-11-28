@@ -309,8 +309,8 @@ screen navigation():
 
             #textbutton _("Start") action Start()
             imagebutton:
-                idle Transform("images/start.png", xysize=(250, 80))
-                hover Transform("images/start.png", xysize=(250, 80))
+                idle Transform("images/start.png", xysize=(250, 100))
+                hover Transform("images/start.png", xysize=(250, 100))
                 action Start()
 
         else:
@@ -319,14 +319,14 @@ screen navigation():
 
             ##textbutton _("Save") action ShowMenu("save")
             imagebutton:
-                idle Transform("images/save.png", xysize=(250, 80))
-                hover Transform("images/save.png", xysize=(250, 80))
+                idle Transform("images/save.png", xysize=(250, 100))
+                hover Transform("images/save.png", xysize=(250, 100))
                 action Start()
 
         ##textbutton _("Load") action ShowMenu("load")
         imagebutton:
-                idle Transform("images/load.png", xysize=(250, 80))
-                hover Transform("images/load.png", xysize=(250, 80))
+                idle Transform("images/load.png", xysize=(250, 100))
+                hover Transform("images/load.png", xysize=(250, 100))
                 action Start()
 
         textbutton _("Preferences") action ShowMenu("preferences")
