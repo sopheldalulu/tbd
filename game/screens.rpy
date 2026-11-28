@@ -311,6 +311,7 @@ screen navigation():
             imagebutton:
                 idle Transform("images/start.png", xysize=(250, 100))
                 hover Transform("images/start.png", xysize=(250, 100))
+                at button_hover
                 action Start()
 
         else:
@@ -321,15 +322,22 @@ screen navigation():
             imagebutton:
                 idle Transform("images/save.png", xysize=(250, 100))
                 hover Transform("images/save.png", xysize=(250, 100))
+                at button_hover
                 action Start()
 
         ##textbutton _("Load") action ShowMenu("load")
         imagebutton:
                 idle Transform("images/load.png", xysize=(250, 100))
                 hover Transform("images/load.png", xysize=(250, 100))
+                at button_hover
                 action Start()
 
-        textbutton _("Preferences") action ShowMenu("preferences")
+        ##textbutton _("Preferences") action ShowMenu("preferences")
+        imagebutton:
+                idle Transform("images/preferences.png", xysize=(250, 100))
+                hover Transform("images/preferences.png", xysize=(250, 100))
+                at button_hover
+                action Start()
 
         if _in_replay:
 
@@ -351,6 +359,16 @@ screen navigation():
             ## The quit button is banned on iOS and unnecessary on Android and
             ## Web.
             textbutton _("Quit") action Quit(confirm=not main_menu)
+
+transform button_hover:
+    zoom 1.0
+
+    on idle:
+        ease 0.2 zoom 1.0
+
+    on hover:
+        ease 0.2 zoom 1.08
+
 
 
 style navigation_button is gui_button
