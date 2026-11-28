@@ -323,21 +323,21 @@ screen navigation():
                 idle Transform("images/save.png", xysize=(250, 100))
                 hover Transform("images/save.png", xysize=(250, 100))
                 at button_hover
-                action Start()
+                action ShowMenu("save")
 
         ##textbutton _("Load") action ShowMenu("load")
         imagebutton:
                 idle Transform("images/load.png", xysize=(250, 100))
                 hover Transform("images/load.png", xysize=(250, 100))
                 at button_hover
-                action Start()
+                action ShowMenu("load")
 
         ##textbutton _("Preferences") action ShowMenu("preferences")
         imagebutton:
                 idle Transform("images/preferences.png", xysize=(250, 100))
                 hover Transform("images/preferences.png", xysize=(250, 100))
                 at button_hover
-                action Start()
+                action ShowMenu("preferences")
 
         if _in_replay:
 
@@ -347,7 +347,12 @@ screen navigation():
 
             textbutton _("Main Menu") action MainMenu()
 
-        textbutton _("About") action ShowMenu("about")
+        #textbutton _("About") action ShowMenu("about")
+        imagebutton:
+                idle Transform("images/about.png", xysize=(250, 100))
+                hover Transform("images/about.png", xysize=(250, 100))
+                at button_hover
+                action ShowMenu("about")
 
         if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
@@ -358,7 +363,12 @@ screen navigation():
 
             ## The quit button is banned on iOS and unnecessary on Android and
             ## Web.
-            textbutton _("Quit") action Quit(confirm=not main_menu)
+            #textbutton _("Quit") action Quit(confirm=not main_menu)
+            imagebutton:
+                idle Transform("images/quit.png", xysize=(250, 100))
+                hover Transform("images/quit.png", xysize=(250, 100))
+                at button_hover
+                action Quit(confirm=not main_menu)
 
 transform button_hover:
     zoom 1.0
