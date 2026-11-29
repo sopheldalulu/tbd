@@ -357,7 +357,12 @@ screen navigation():
         if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
             ## Help isn't necessary or relevant to mobile devices.
-            textbutton _("Help") action ShowMenu("help")
+            #textbutton _("Help") action ShowMenu("help")
+            imagebutton:
+                idle Transform("images/help.png", xysize=(250, 100))
+                hover Transform("images/help.png", xysize=(250, 100))
+                at button_hover
+                action ShowMenu("help")
 
         if renpy.variant("pc"):
 
