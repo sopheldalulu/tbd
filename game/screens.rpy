@@ -659,6 +659,7 @@ screen file_slots(title):
     use game_menu(title):
 
         fixed:
+            add "gui/save_load bg.png" xpos 0 ypos 0
 
             ## This ensures the input will get the enter event before any of the
             ## buttons do.
