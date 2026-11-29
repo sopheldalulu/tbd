@@ -742,7 +742,7 @@ screen file_slots(title):
                         textbutton _("Download Sync"):
                             action DownloadSync()
                             xalign 0.5
-            add "gui/save_load bg.png" xpos 0 ypos 0
+            
 
 
 style page_label is gui_label
