@@ -35,11 +35,11 @@ define gui.idle_color = '#e08989'
 define gui.idle_small_color = '#ffe6e6'
 
 ## The color that is used for buttons and bars that are hovered.
-define gui.hover_color = '#c1e0ff'
+define gui.hover_color = '#df6868'
 
 ## The color used for a text button when it is selected but not focused. A
 ## button is selected if it is the current screen or preference value.
-define gui.selected_color = '#ffffff'
+define gui.selected_color = '#5884cf'
 
 ## The color used for a text button when it cannot be selected.
 define gui.insensitive_color = '#8888887f'
@@ -51,7 +51,7 @@ define gui.hover_muted_color = '#5b7a99'
 
 ## The colors used for dialogue and menu choice text.
 define gui.text_color = '#5a3e36'
-define gui.interface_text_color = '#ffffff'
+define gui.interface_text_color = '#b96868'
 
 
 ## Fonts and Font Sizes ########################################################
