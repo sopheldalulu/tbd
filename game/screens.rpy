@@ -235,6 +235,7 @@ style choice_button_text is default:
 ## The quick menu is displayed in-game to provide easy access to the out-of-game
 ## menus.
 
+
 screen quick_menu():
 
     zorder 100
@@ -244,27 +245,50 @@ screen quick_menu():
         hbox:
             style_prefix "quick"
             style "quick_menu"
+
             spacing 15
 
-            textbutton _("Back") action Rollback()
-            textbutton _("History") action ShowMenu("history")
-            textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
-            textbutton _("Auto") action Preference("auto-forward", "toggle")
+            imagebutton:
+                idle Transform("images/back.png", xysize=(100, 40))
+                hover Transform("images/back.png", xysize=(105, 42))
+                action Rollback()
+
+            imagebutton:
+                idle Transform("images/history.png", xysize=(100, 40))
+                hover Transform("images/history.png", xysize=(105, 42))
+                action ShowMenu("history")
+
+            imagebutton:
+                idle Transform("images/skip.png", xysize=(100, 40))
+                hover Transform("images/skip.png", xysize=(105, 42))
+                action Skip()
+                alternate Skip(fast=True, confirm=True)
+
+            imagebutton:
+                idle Transform("images/auto.png", xysize=(100, 40))
+                hover Transform("images/auto.png", xysize=(105, 42))
+                action Preference("auto-forward", "toggle")
 
             imagebutton:
                 idle Transform("images/save.png", xysize=(100, 40))
                 hover Transform("images/save.png", xysize=(105, 42))
-                yalign 0.5
                 action ShowMenu("save")
 
-            textbutton _("Q.Save") action QuickSave()
-            textbutton _("Q.Load") action QuickLoad()
+            imagebutton:
+                idle Transform("images/qsave.png", xysize=(100, 40))
+                hover Transform("images/qsave.png", xysize=(105, 42))
+                action QuickSave()
+
+            imagebutton:
+                idle Transform("images/qload.png", xysize=(100, 40))
+                hover Transform("images/qload.png", xysize=(105, 42))
+                action QuickLoad()
 
             imagebutton:
                 idle Transform("images/preferences.png", xysize=(100, 40))
                 hover Transform("images/preferences.png", xysize=(105, 42))
-                yalign 0.5
                 action ShowMenu("preferences")
+
 
 
 ## This code ensures that the quick_menu screen is displayed in-game, whenever

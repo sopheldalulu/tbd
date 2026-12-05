@@ -3,7 +3,7 @@
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
 
-define c = Character("Cat", color="#ffffff")
+define c = Character("cat???", color="#ffffff")
 image cat = "images/cat.png"
 transform cat_position:
     zoom 1.0
