@@ -255,7 +255,7 @@ screen quick_menu():
 
             imagebutton:
                 idle Transform("images/history.png", xysize=(100, 40))
-                hover Transform("images/history.png", xysize=(105, 42))
+                hover Transform("images/history.png", xysize=(100, 40))
                 action ShowMenu("history")
 
             imagebutton:
