@@ -237,7 +237,6 @@ style choice_button_text is default:
 
 screen quick_menu():
 
-    ## Ensure this appears on top of other screens.
     zorder 100
 
     if quick_menu:
@@ -245,23 +244,27 @@ screen quick_menu():
         hbox:
             style_prefix "quick"
             style "quick_menu"
+            spacing 15
 
             textbutton _("Back") action Rollback()
-            textbutton _("History") action ShowMenu('history')
+            textbutton _("History") action ShowMenu("history")
             textbutton _("Skip") action Skip() alternate Skip(fast=True, confirm=True)
             textbutton _("Auto") action Preference("auto-forward", "toggle")
-            ##textbutton _("Save") action ShowMenu('save')
+
             imagebutton:
-                idle "images/save.png"
-                hover Transform("images/save.png", zoom=1.05)
+                idle Transform("images/save.png", xysize=(100, 40))
+                hover Transform("images/save.png", xysize=(105, 42))
+                yalign 0.5
+                action ShowMenu("save")
 
             textbutton _("Q.Save") action QuickSave()
             textbutton _("Q.Load") action QuickLoad()
-            #textbutton _("Prefs") action ShowMenu('preferences')
-            imagebutton:
-                idle "images/preferences.png"
-                hover Transform("images/preferences.png", zoom=1.05)
 
+            imagebutton:
+                idle Transform("images/preferences.png", xysize=(100, 40))
+                hover Transform("images/preferences.png", xysize=(105, 42))
+                yalign 0.5
+                action ShowMenu("preferences")
 
 
 ## This code ensures that the quick_menu screen is displayed in-game, whenever
