@@ -30,33 +30,32 @@ transform janie_position:
 define p = Character("you", color="#ffffff")
 define mystery = Character("???", color="#ffe6e6")
 
+#player stats
+default friendship = 0
+default knowledge = 0
+default independence = 0
+
 
 # The game starts here.
 
 label start:
 
-    # Show a background. This uses a placeholder by default, but you can
-    # add a file (named either "bg room.png" or "bg room.jpg") to the
-    # images directory to show it.
+    scene black
+    with fade
+    
+    centered "chapter 1: stray encounter"
+    "another long day."
+    "the sun had already set, and the streets were quiet."
+    "all i wanted was to get home, take a shower, go to bed, and forget about my responsibilities."
+    "unfortunately, it seemed the universe had other plans for me."
 
-    scene bg room
-
-    # This shows a character sprite. A placeholder is used, but you can
-    # replace it by adding a file named "eileen happy.png" to the images
-    # directory.
-
-    show cat at cat_position
-    with dissolve
     c "nya~"
-    narrator "in a more lost and helpless manner it meows again"
-    c "nya~!!!!"
+    p "what the-"
+    "i stoppped walking"
+    "was that a cat?"
+    c "nya~!!"
+    "another meow, this time sounded more lost and helpless"
 
-    # These display lines of dialogue.
-
-    j "You've created a new Ren'Py game."
-
-    j "Once you add a story, pictures, and music, you can release it to the world!"
-
-    # This ends the game.
+    
 
     return
