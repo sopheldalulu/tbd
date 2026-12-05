@@ -6,9 +6,10 @@
 define c = Character("Cat", color="#ffffff")
 image cat = "images/cat.png"
 transform cat_position:
-    zoom 0.7
+    zoom 1.0
     xalign 0.5
     yalign 1.0
+    yoffset -190
     
 define s = Character("Sophie")
 define u = Character("user")

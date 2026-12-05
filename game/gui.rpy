@@ -50,7 +50,7 @@ define gui.muted_color = '#3d5166'
 define gui.hover_muted_color = '#5b7a99'
 
 ## The colors used for dialogue and menu choice text.
-define gui.text_color = '#5a3e36'
+define gui.text_color = '#ffe6e6'
 define gui.interface_text_color = '#b96868'
 
 
@@ -97,7 +97,7 @@ define gui.game_menu_background = "gui/bgmain.png"
 ## time.
 
 ## The height of the textbox containing dialogue.
-define gui.textbox_height = 278
+define gui.textbox_height = 240
 
 ## The placement of the textbox vertically on the screen. 0.0 is the top, 0.5 is
 ## center, and 1.0 is the bottom.
