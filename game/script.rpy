@@ -50,8 +50,8 @@ default independence = 0
 #backgrounds
 # BACKGROUNDS
 
-image bg street = Transform("images/backgrounds/street.png", xysize=(1920, 1080))
-image bg room = Transform("images/backgrounds/room.png", xysize=(1920, 1080))
+
+image bg room = Transform("images/backgrounds/livingroom.png", xysize=(1920, 1080))
 image bg bedroom = Transform("images/backgrounds/bedroom.png", xysize=(1920, 1080))
 image bg kitchen = Transform("images/backgrounds/kitchen.png", xysize=(1920, 1080))
 image bg office = Transform("images/backgrounds/office.png", xysize=(1920, 1080))
@@ -69,7 +69,7 @@ label character_setup:
         $ player_name = "Yuu"
     
     "nice to meet you, [player_name]!"
-        "What pronouns do you use?"
+    "What pronouns do you use?"
 
     menu:
 
@@ -139,8 +139,6 @@ label character_setup:
 
 label start:
 
-    call character_setup
-
     scene black
     with fade
     
@@ -156,6 +154,53 @@ label start:
     "was that a cat?"
     c "nya~!!"
     "another meow, this time sounded more lost and helpless"
+
+    scene bg park
+    with dissolve
+
+    show cat at cat_position
+    with hpunch
+
+    "near a bush sat a small white cat."
+    "its fur was dirty and its little paws were trembling."
+
+    p "hey kitty"
+    p "whatcha doing out here all alone?"
+    c "mrow~"
+    "the cat stared at me with its enormous blue eyes, as if it was trying to tell me something."
+    p "oh come on, you can't just stare at me like that."
+    
+    menu:
+        "slowly offer the cat your hand":
+            $ friendship += 5
+            "i crouched down and carefully extended my hand"
+            "after a moment of hesitation, the cat rubbed its head against my palm, purring softly"
+            c "purr~"
+            p "you're a friendly little thing, aren't you?"
+        
+        "look around for its owner":
+            $ friendship += 2
+            "i looked around the street but nobody seemed to be searching for a cat"
+            p "are you lost?"
+            c "nya..."
+        
+        "sit beside the cat until it feels comfortable":
+            $ friendship += 5
+            "i sat down on the around, giving the cat some space to approach me"
+            "eventually, it walked over and settled beside me"
+            p "there you go. nothing to be afraid of."
+
+    
+    "the cat didn't have a collar, and there was no sign of an owner."
+    "i couldn't bring myself to just leave it here..."
+    p "alright, you can come home with me"
+    c "nya!!"
+    p "but! just for tonight okay, kitty?"
+
+    hide cat
+    with dissolve
+
+    
 
     
 
