@@ -4,7 +4,12 @@
 # name of the character.
 
 define c = Character("Cat", color="#ffffff")
-image = cat = "images/cat.png"
+image cat = "images/cat.png"
+transform cat_position:
+    zoom 0.7
+    xalign 0.5
+    yalign 1.0
+    
 define s = Character("Sophie")
 define u = Character("user")
 
@@ -23,7 +28,7 @@ label start:
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
 
-    show cat at center
+    show cat at cat_position
     with dissolve
     c "nya~"
     narrator "in a more lost and helpless manner it meows again"
