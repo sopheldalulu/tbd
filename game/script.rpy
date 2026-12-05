@@ -3,7 +3,8 @@
 # Declare characters used by this game. The color argument colorizes the
 # name of the character.
 
-define c = Character("Cat")
+define c = Character("Cat", color="#ffffff")
+image = cat = "images/cat.png"
 define s = Character("Sophie")
 define u = Character("user")
 
@@ -22,7 +23,11 @@ label start:
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
 
-    show eileen happy
+    show cat at center
+    with dissolve
+    c "nya~"
+    narrator "in a more lost and helpless manner it meows again"
+    c "nya~!!!!"
 
     # These display lines of dialogue.
 
