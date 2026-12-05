@@ -246,7 +246,7 @@ screen quick_menu():
             style_prefix "quick"
             style "quick_menu"
 
-            spacing 15
+            spacing 40
 
             imagebutton:
                 idle Transform("images/back.png", xysize=(100, 40))
@@ -260,33 +260,33 @@ screen quick_menu():
 
             imagebutton:
                 idle Transform("images/skip.png", xysize=(100, 40))
-                hover Transform("images/skip.png", xysize=(105, 42))
+                hover Transform("images/skip.png", xysize=(100, 40))
                 action Skip()
                 alternate Skip(fast=True, confirm=True)
 
             imagebutton:
                 idle Transform("images/auto.png", xysize=(100, 40))
-                hover Transform("images/auto.png", xysize=(105, 42))
+                hover Transform("images/auto.png", xysize=(100, 40))
                 action Preference("auto-forward", "toggle")
 
             imagebutton:
                 idle Transform("images/save.png", xysize=(100, 40))
-                hover Transform("images/save.png", xysize=(105, 42))
+                hover Transform("images/save.png", xysize=(100, 40))
                 action ShowMenu("save")
 
             imagebutton:
                 idle Transform("images/qsave.png", xysize=(100, 40))
-                hover Transform("images/qsave.png", xysize=(105, 42))
+                hover Transform("images/qsave.png", xysize=(100, 40))
                 action QuickSave()
 
             imagebutton:
                 idle Transform("images/qload.png", xysize=(100, 40))
-                hover Transform("images/qload.png", xysize=(105, 42))
+                hover Transform("images/qload.png", xysize=(100, 40))
                 action QuickLoad()
 
             imagebutton:
                 idle Transform("images/preferences.png", xysize=(100, 40))
-                hover Transform("images/preferences.png", xysize=(105, 42))
+                hover Transform("images/preferences.png", xysize=(100, 40))
                 action ShowMenu("preferences")
 
 
