@@ -11,8 +11,24 @@ transform cat_position:
     yalign 1.0
     yoffset -190
     
-define s = Character("Sophie")
-define u = Character("user")
+define j = Character("janie", color="#ff9494")
+image janie angry = "images/janie_angry.png"
+image janie annoyed = "images/janie_annoyed.png"
+image janie annoyed_talking = "images/janie_annoyed_talking.png"
+image janie confused = "images/janie_confused.png"
+image janie happy = "images/janie_happy.png"
+image janie neutral = "images/janie_neutral.png"
+image janie normal_talking = "images/janie_normal_talking.png"
+image janie pout = "images/janie_pout.png"
+image janie smug = "images/janie_smug.png"
+image janie worried = "images/janie_worried.png"
+transform janie_position:
+    zoom 0.85
+    xalign 0.5
+    yalign 1.0
+
+define p = Character("you", color="#ffffff")
+define mystery = Character("???", color="#ffe6e6")
 
 
 # The game starts here.
@@ -37,9 +53,9 @@ label start:
 
     # These display lines of dialogue.
 
-    c "You've created a new Ren'Py game."
+    j "You've created a new Ren'Py game."
 
-    c "Once you add a story, pictures, and music, you can release it to the world!"
+    j "Once you add a story, pictures, and music, you can release it to the world!"
 
     # This ends the game.
 
