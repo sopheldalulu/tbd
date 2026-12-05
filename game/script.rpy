@@ -27,18 +27,119 @@ transform janie_position:
     xalign 0.5
     yalign 1.0
 
-define p = Character("you", color="#ffffff")
+
 define mystery = Character("???", color="#ffe6e6")
+
+#player options
+default player_name = "Player"
+
+define p = Character("[player_name]", color="#ffffff")
+
+default subject = "they"
+default object_pronoun = "them"
+default possessive = "their"
+default possessive_pronoun = "theirs"
+default verb_be = "are"
+default verb_have = "have"
 
 #player stats
 default friendship = 0
 default knowledge = 0
 default independence = 0
 
+#backgrounds
+# BACKGROUNDS
+
+image bg street = Transform("images/backgrounds/street.png", xysize=(1920, 1080))
+image bg room = Transform("images/backgrounds/room.png", xysize=(1920, 1080))
+image bg bedroom = Transform("images/backgrounds/bedroom.png", xysize=(1920, 1080))
+image bg kitchen = Transform("images/backgrounds/kitchen.png", xysize=(1920, 1080))
+image bg office = Transform("images/backgrounds/office.png", xysize=(1920, 1080))
+image bg supermarket = Transform("images/backgrounds/supermarket.png", xysize=(1920, 1080))
+image bg park = Transform("images/backgrounds/park.png", xysize=(1920, 1080))
+
+#character setup
+label character_setup:
+    scene black
+    with fade
+    centered "before this story begins..."
+    "what is your name?"
+    $ player_name = renpy.input("enter your name:", length=20).strip()
+    if player_name == "":
+        $ player_name = "Yuu"
+    
+    "nice to meet you, [player_name]!"
+        "What pronouns do you use?"
+
+    menu:
+
+        "She / Her":
+
+            $ subject = "she"
+            $ object_pronoun = "her"
+            $ possessive = "her"
+            $ possessive_pronoun = "hers"
+            $ verb_be = "is"
+            $ verb_have = "has"
+
+        "He / Him":
+
+            $ subject = "he"
+            $ object_pronoun = "him"
+            $ possessive = "his"
+            $ possessive_pronoun = "his"
+            $ verb_be = "is"
+            $ verb_have = "has"
+
+        "They / Them":
+
+            $ subject = "they"
+            $ object_pronoun = "them"
+            $ possessive = "their"
+            $ possessive_pronoun = "theirs"
+            $ verb_be = "are"
+            $ verb_have = "have"
+
+        "Custom pronouns":
+
+            $ subject = renpy.input("Subject (e.g. she, he, they):", length=20).strip() or "they"
+
+            $ object_pronoun = renpy.input("Object (e.g. her, him, them):", length=20).strip() or "them"
+
+            $ possessive = renpy.input("Possessive (e.g. her, his, their):", length=20).strip() or "their"
+
+            $ possessive_pronoun = renpy.input("Possessive pronoun (e.g. hers, his, theirs):", length=20).strip() or "theirs"
+
+            "Which verb form should we use?"
+
+            menu:
+
+                "Is / Has":
+
+                    $ verb_be = "is"
+                    $ verb_have = "has"
+
+                "Are / Have":
+
+                    $ verb_be = "are"
+                    $ verb_have = "have"
+
+    "Your name is [player_name!q]."
+
+    "Your pronouns are [subject!q]/[object_pronoun!q]."
+
+    menu:
+        "yes, that's correct.":
+            jump start
+        "no, i want to change them.":
+            jump character_setup
+
 
 # The game starts here.
 
 label start:
+
+    call character_setup
 
     scene black
     with fade
@@ -57,5 +158,7 @@ label start:
     "another meow, this time sounded more lost and helpless"
 
     
+
+
 
     return
