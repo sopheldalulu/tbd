@@ -130,7 +130,7 @@ label character_setup:
 
     menu:
         "yes, that's correct.":
-            jump start
+            jump chapter_one
         "no, i want to change them.":
             jump character_setup
 
@@ -139,6 +139,9 @@ label character_setup:
 
 label start:
 
+    jump character_setup
+
+label chapter_one:
     scene black
     with fade
     
@@ -196,9 +199,69 @@ label start:
     p "alright, you can come home with me"
     c "nya!!"
     p "but! just for tonight okay, kitty?"
+    "famous last words."
+    "ayogima 🤣🤣"
 
     hide cat
     with dissolve
+    jump arriving_home
+
+#arriving home
+label arriving_home:
+    scene bg room
+    with fade
+    show cat at cat_position
+    with dissolve
+    
+    p "home sweet home"
+    p "it's not much, but it's warmer than being outside."
+    "the cat immediately began exploring every corner of the room."
+    p "make yourself comfortable i guess"
+    c "nya~"
+    "i laughed and went to go prepare some water and a comfy blanket for the cat"
+    "within minutes it had made itself at home."
+
+    menu:
+        "gently pet the cat":
+            $ friendship += 5
+            "i gently stroked its soft white fur"
+            c "purrrrrr"
+            p "goodnight kitty"
+
+        "let the cat rest":
+            $ independence += 2
+            "it looked exhausted so i decided to leave it alone"
+            p "get some sleep. you've had a looooong day"
+    
+    hide cat
+    with dissolve
+
+    scene bg bedroom
+    with fade
+
+    "i turned off the lights and headed to bed, exhausted"
+    "...and for the first time in a long time, my home felt a little less empty"
+
+    scene black
+    with fade
+
+    "that night, something...strange. happened"
+    pause 0.5
+    "something that honestly should NOT have even been possible?!"
+
+    jump transformation
+
+#chapter 2: wait...youre human?!
+label transformation:
+    scene black
+    with fade
+
+    centered "chapter 2: wait...you're human?!"
+
+    scene bg bedroom
+    with fade
+    "the next morning"
+    "i jolted awake to the sound of "
 
     
 
