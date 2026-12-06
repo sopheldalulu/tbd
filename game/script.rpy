@@ -293,14 +293,14 @@ label transformation:
     "and cat ears."
 
     p "W-WHO ARE YOU?!!!!!???"
-    show janie worried at janie_position
+    show janie worried
     mystery "why are you making that noise? and that face?"
     p "WHAT...WHAT ARE YOU DOING IN MY HOUSE?!"
-    show janie annoyed talking at janie_position
+    show janie annoyed talking
     mystery "you brought me here yesterday."
     p "..."
     p "i brought home a cat."
-    show janie smug at janie_position
+    show janie smug
     mystery "exactly."
 
     
