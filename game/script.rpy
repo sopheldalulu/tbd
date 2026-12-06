@@ -146,6 +146,8 @@ label chapter_one:
     with fade
     
     centered "chapter 1: stray encounter"
+    scene nightstreet
+    with fade
     "another long day."
     "the sun had already set, and the streets were quiet."
     "all i wanted was to get home, take a shower, go to bed, and forget about my responsibilities."
@@ -158,7 +160,7 @@ label chapter_one:
     c "nya~!!"
     "another meow, this time sounded more lost and helpless"
 
-    scene bg park
+    scene bg nightpark
     with dissolve
 
     show cat at cat_position
