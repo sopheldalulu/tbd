@@ -49,8 +49,8 @@ default independence = 0
 
 #backgrounds
 # BACKGROUNDS
-
-
+image bg nightpark = Transform("images/backgrounds/nightpark.png", xysize=(1920, 1080))
+image bg nightstreet = Transform("images/backgrounds/nightstreet.png", xysize=(1920, 1080))
 image bg room = Transform("images/backgrounds/livingroom.png", xysize=(1920, 1080))
 image bg bedroom = Transform("images/backgrounds/bedroom.png", xysize=(1920, 1080))
 image bg kitchen = Transform("images/backgrounds/kitchen.png", xysize=(1920, 1080))
