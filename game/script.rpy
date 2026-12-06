@@ -14,11 +14,11 @@ transform cat_position:
 define j = Character("janie", color="#ff9494")
 image janie angry = "images/janie_angry.png"
 image janie annoyed = "images/janie_annoyed.png"
-image janie annoyed_talking = "images/janie_annoyed_talking.png"
+image janie annoyed talking = "images/janie_annoyed_talking.png"
 image janie confused = "images/janie_confused.png"
 image janie happy = "images/janie_happy.png"
 image janie neutral = "images/janie_neutral.png"
-image janie normal_talking = "images/janie_normal_talking.png"
+image janie normal talking = "images/janie_normal_talking.png"
 image janie pout = "images/janie_pout.png"
 image janie smug = "images/janie_smug.png"
 image janie worried = "images/janie_worried.png"
@@ -240,7 +240,7 @@ label arriving_home:
     hide cat
     with dissolve
 
-    scene bg bedroom
+    scene bg nightbed
     with fade
 
     "i turned off the lights and headed to bed, exhausted"
@@ -265,7 +265,39 @@ label transformation:
     scene bg bedroom
     with fade
     "the next morning"
-    "i jolted awake to the sound of "
+    "i jolted awake to the sound of a loud thud in the living room"
+
+    with vpunch
+    mystery "OW!!"
+    p "ugh...agh..."
+    p "whaat.."
+    p "please don't tell me the cat broke something alreadyyy"
+    "my words slurred from sleep"
+    mystery "why are these things so difficult to use?!"
+    p "wait..."
+    p "what the hell is that voice?!"
+    "that was NOT a meow."
+    "i rubbed my eyes and bolted to the living room."
+
+    scene bg room
+    with hpunch
+
+    show janie confused at janie_position
+    with hpunch
+    "there was not a cat in my living room but a girl?!"
+    "she was white hair, bright blue eyes..."
+    "and cat ears."
+
+    p "W-WHO ARE YOU?!!!!!???"
+    show janie worried
+    mystery "why are you making that noise? and that face?"
+    p "WHAT...WHAT ARE YOU DOING IN MY HOUSE?!"
+    show janie annoyed talking
+    mystery "you brought me here yesterday."
+    p "..."
+    p "i brought home a cat."
+    show janie smug
+    mystery "exactly."
 
     
 
