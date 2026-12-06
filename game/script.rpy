@@ -302,10 +302,77 @@ label transformation:
     p "i brought home a cat."
     show janie smug
     mystery "exactly."
+    p "..."
+    p "no."
+    show janie neutral
+    mystery "yes"
+    p "absolutely not."
+    show janie pout
+    mystery "you are being really dramatic"
+    p "you were a CAT. a C-A-T cat!"
+    show janie angry
+    mystery "and you're LOUD"
+    show janie neutral
+    "we stared at each other for a moment, both of us trying to process the situation"
+    p "okay."
+    p "i am going back to bed."
+    scene bg room
+    with fade
 
+    show janie neutral
+    with dissolve
+    p "okay. let's start over."    
+    p "you're telling me that you were a cat yesterday, and now you're a human?"   
+    show janie normal talking
+    mystery "yes. how many times must i explain it?"
+    show janie annoyed
+    p "and you have absolutely no idea how this happened?"
+    show janie confused
+    mystery "no..."
+    show janie annoyed talking
+    with hpunch
+    mystery "i went to sleep, and when i woke up, i looked like THIS."
+    show janie worried 
+    mystery "is there something wrong with me? am i sick?"
+    menu:
+        "reassure her":
+            $ friendship += 10
+            p "no, you're just a little different."
+            p "we'll figure this out together."
+            show janie happy
+            mystery "really?"
+            p "really."
+        "try to understand what happened":
+            $ knowledge += 5
+            p "there must be some explanation for this."
+            show janie confused
+            mystery "do humans normally turn into cats?"
+            p "...not that i'm aware of?"
+        "make a joke to lighten the mood":
+            $ friendship += 5
+            p "well, at least i won't need to buy a little box anymore!"
+            show janie annoyed talking
+            mystery "i dont know what that means."
+            p "probably for the best."
+    show janie neutral
+    p "anyway, do you have a name?"
+    show janie confused
+    mystery "a name?"
+    p "something people call you"
+    show janie normal talking
+    mystery "yesterday you called me kitty?"
+    show janie neutral
+    p "...right. we should probably find you a proper name."
+    "how about janie?"
+    show janie confused
+    mystery "ja...nie?"
+    p "yeah. it's a nice name."
+    show janie happy
+    j "janie."
+    j "i like it-nya!"
+    $ friendship += 5
     
 
-    
 
 
 
