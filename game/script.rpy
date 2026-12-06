@@ -370,8 +370,9 @@ label transformation:
     show janie happy
     j "janie."
     j "i like it-nya!"
+    show janie annoyed
     $ friendship += 5
-    
+
 
 
 
