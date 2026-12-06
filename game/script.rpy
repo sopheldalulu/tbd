@@ -146,7 +146,7 @@ label chapter_one:
     with fade
     
     centered "chapter 1: stray encounter"
-    scene nightstreet
+    scene bg nightstreet
     with fade
     "another long day."
     "the sun had already set, and the streets were quiet."
@@ -210,7 +210,7 @@ label chapter_one:
 
 #arriving home
 label arriving_home:
-    scene bg room
+    scene bg livingroom
     with fade
     show cat at cat_position
     with dissolve
