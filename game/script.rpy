@@ -23,7 +23,7 @@ image janie pout = "images/janie_pout.png"
 image janie smug = "images/janie_smug.png"
 image janie worried = "images/janie_worried.png"
 transform janie_position:
-    zoom 0.85
+    xysize (750, 750)
     xalign 0.5
     yalign 1.0
 
@@ -212,7 +212,7 @@ label chapter_one:
 
 #arriving home
 label arriving_home:
-    scene bg livingroom
+    scene bg nightliving
     with fade
     show cat at cat_position
     with dissolve
@@ -282,21 +282,24 @@ label transformation:
     scene bg room
     with hpunch
 
-    show janie confused at janie_position
+    show janie confused = Transform(
+        "images/janie_confused.png",
+        xysize=(850, 850)
+        )
     with hpunch
     "there was not a cat in my living room but a girl?!"
     "she was white hair, bright blue eyes..."
     "and cat ears."
 
     p "W-WHO ARE YOU?!!!!!???"
-    show janie worried
+    show janie worried at janie_position
     mystery "why are you making that noise? and that face?"
     p "WHAT...WHAT ARE YOU DOING IN MY HOUSE?!"
-    show janie annoyed talking
+    show janie annoyed talking at janie_position
     mystery "you brought me here yesterday."
     p "..."
     p "i brought home a cat."
-    show janie smug
+    show janie smug at janie_position
     mystery "exactly."
 
     
