@@ -57,6 +57,8 @@ image bg kitchen = Transform("images/backgrounds/kitchen.png", xysize=(1920, 108
 image bg office = Transform("images/backgrounds/office.png", xysize=(1920, 1080))
 image bg supermarket = Transform("images/backgrounds/supermarket.png", xysize=(1920, 1080))
 image bg park = Transform("images/backgrounds/park.png", xysize=(1920, 1080))
+image bg nightliving = Transform("images/backgrounds/nightliving.png", xysize=(1920, 1080))
+image bg nightbed = Transform("images/backgrounds/nightbed.png", xysize=(1920, 1080))
 
 #character setup
 label character_setup:
