@@ -12,16 +12,20 @@ transform cat_position:
     yoffset -190
     
 define j = Character("janie", color="#ff9494")
-image janie angry = "images/janie_angry.png"
-image janie annoyed = "images/janie_annoyed.png"
-image janie annoyed talking = "images/janie_annoyed_talking.png"
-image janie confused = "images/janie_confused.png"
-image janie happy = "images/janie_happy.png"
-image janie neutral = "images/janie_neutral.png"
-image janie normal talking = "images/janie_normal_talking.png"
-image janie pout = "images/janie_pout.png"
-image janie smug = "images/janie_smug.png"
-image janie worried = "images/janie_worried.png"
+image janie angry = im.Scale("images/janie_angry.png", 850, 850)
+image janie annoyed = im.Scale("images/janie_annoyed.png", 850, 850)
+image janie annoyed talking = im.Scale("images/janie_annoyed_talking.png", 850, 850)
+image janie confused = im.Scale("images/janie_confused.png", 850, 850)
+image janie happy = im.Scale("images/janie_happy.png", 850, 850)
+image janie neutral = im.Scale("images/janie_neutral.png", 850, 850)
+image janie normal talking = im.Scale("images/janie_normal_talking.png", 850, 850)
+image janie pout = im.Scale("images/janie_pout.png", 850, 850)
+image janie smug = im.Scale("images/janie_smug.png", 850, 850)
+image janie worried = im.Scale("images/janie_worried.png", 850, 850)
+
+transform janie_position:
+    xalign 0.5
+    yalign 1.0
 transform janie_position:
     xysize (750, 750)
     xalign 0.5
@@ -282,10 +286,7 @@ label transformation:
     scene bg room
     with hpunch
 
-    show janie confused = Transform(
-        "images/janie_confused.png",
-        xysize=(850, 850)
-        )
+    show janie confused
     with hpunch
     "there was not a cat in my living room but a girl?!"
     "she was white hair, bright blue eyes..."
