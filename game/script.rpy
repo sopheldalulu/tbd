@@ -289,7 +289,7 @@ label transformation:
     show janie confused
     with hpunch
     "there was not a cat in my living room but a girl?!"
-    "she was white hair, bright blue eyes..."
+    "she has white hair, bright blue eyes..."
     "and cat ears."
 
     p "W-WHO ARE YOU?!!!!!???"
@@ -350,7 +350,7 @@ label transformation:
             p "...not that i'm aware of?"
         "make a joke to lighten the mood":
             $ friendship += 5
-            p "well, at least i won't need to buy a little box anymore!"
+            p "well, at least i won't need to buy a litter box anymore!"
             show janie annoyed talking
             mystery "i dont know what that means."
             p "probably for the best."
